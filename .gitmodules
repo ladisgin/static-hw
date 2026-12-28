@@ -1,0 +1,3 @@
+[submodule "practice/tip"]
+	path = practice/tip
+	url = https://github.com/vorpal-research/TIP.git
