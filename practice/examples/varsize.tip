@@ -1,0 +1,9 @@
+main() {
+    var flag, x, y, z, product;
+    flag = input > 0;
+    if (flag) { x = -1; } else { x = 200; }
+    y = (byte)(x);
+    z = (char)(input);
+    product = z * z;
+    return y;
+}
